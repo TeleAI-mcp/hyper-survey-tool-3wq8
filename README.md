@@ -1,2 +1,3 @@
-# hyper-survey-tool-3wq8
-Automated issue comment bot repository
+# Hyper Survey Tool 3Wq8
+
+Automated issue comment bot repository.
